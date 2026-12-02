@@ -8,6 +8,8 @@
     <title>jayconnect</title>
 </head>
 <body>
+    <body id="tip" onload="preload()">
+    <div id="preload"></div>
     <div class="top">
         <div class="container">
             <div class="element">
@@ -16,10 +18,10 @@
                 </div>
                 <div class="nav">
                     <ul>
-                        <li><a href="" class="active">home</a></li>
+                        <li><a href="index.html" class="active">home</a></li>
                         <li><a href="#service">service</a>  </li>
-                        <li><a href="">portfolio</a></li>
-                        <li><a href="">about</a></li>
+                        <li><a href="#">portfolio</a></li>
+                        <li><a href="about.html">about</a></li>
                         <li><a href="#contact">contact</a></li>
                     </ul>
                 </div>
@@ -32,26 +34,29 @@
     <div class="bg">
         <div class="sos">
             <ul>
-                <li><a href="https://web.facebook.com/Johnson.Caleb.52"><i class="fab fa-facebook"></i></a></li>
-                <li><a href="https://github.com/jaykelly997"><i class="fab fa-github"></i></a></li>
-                <li><a href="https://linkedin.com/in/johnson-caleb-30400b291"><i class="fab fa-linkedin"></i></a></li>
-                <li><a href="https://x.com/Jaykelly997"><i class="fab fa-x"></i></a></li>
-                <li><a href="https://wa.me/message/WHREAPC3O3NQG1"><i class="fab fa-whatsapp"></i></a></li>
+                <li><a href="https://web.facebook.com/Johnson.Caleb.52" target="_blank"><i class="fab fa-facebook"></i></a></li>
+                <li><a href="https://github.com/jaykelly997" target="_blank"><i class="fab fa-github"></i></a></li>
+                <li><a href="https://linkedin.com/in/johnson-caleb-30400b291" target="_blank"><i class="fab fa-linkedin"></i></a></li>
+                <li><a href="https://x.com/Jaykelly997" target="_blank"><i class="fab fa-x"></i></a></li>
+                <li><a href="https://wa.me/message/WHREAPC3O3NQG1" target="_blank"><i class="fab fa-whatsapp"></i></a></li>
             </ul>
         </div>
         <div class="container">
             <div class="text">
                 <span>hello!</span>
                 <h2>I am Johnson, Caleb Onyekachi</h2>
-                <h4>full stack web developer</h4>
+                <h4 class="typewriter">full stack web developer</h4>
                 <div class="lk">
                     <ul>
                         <li><a href="image/updated-Tech-cv.docx" download="" id="cv">Download CV</a></li>
-                        <li><a href="jaykelly997.github.io/education" id="pt">View Portfolio</a></li>
+                        <li><a href="https://github.com/jaykelly997.github.io/education" id="pt">View Portfolio</a></li>
                     </ul>
                 </div>
             </div>
         </div>
+    </div>
+     <div class="up">
+        <span><a href="#tip"><i class="fa fa-arrow-up"></i></a></span>
     </div>
     <div class="service" id="service">
         <div class="container">
@@ -62,40 +67,52 @@
                 </div>
                 <div class="element">
                     <div class="card">
-                        <a href="">
+                        <a href="courses.php">
+                            <div class="s-logo">
+                                <img src="image/ui-logo.jpg" alt="">
+                            </div>
+                            <h3>Coaching services</h3>
+                            <p>with right mentorship, guidiance and clear roadmap, we facilitate knowledge across tech skills. <br>Click to discover our courses </p>
+                            <div class="dis">
+                                <span>view <i class="fa fa-arrow-right"></i></span>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="card" id="pp" onclick="openpopup('UI/UX DESIGN')">
+                        <!-- <a href=""> -->
                             <div class="s-logo">
                                 <img src="image/ui-logo.jpg" alt="">
                             </div>
                             <h3>UI/UX DESIGN</h3>
                             <p>UI/UX blends clarity and delight: intuitive interfaces, accessible flows, responsive design, visual hierarchy, feedback, consistency, iteration, empathy.</p>
                             <div class="dis">
-                                <a href="">discover <i class="fa fa-arrow-right"></i></a>
+                                <a href="">View <i class="fa fa-arrow-right"></i></a>
                             </div>
-                        </a>
+                        <!-- </a> -->
                     </div>
-                    <div class="card">
-                        <a href="">
+                    <div class="card" id="pp" onclick="openpopup('FRONTEND DEVELOPMENT')">
+                        <!-- <a href=""> -->
                             <div class="s-logo">
                                 <img src="image/web-logo.png" alt="">
                             </div>
                             <h3>FRONTEND DEVELOPMENT</h3>
                             <p>turn your creativity into realization with responsive, top notch design with and good performance</p>
                             <div class="dis">
-                                <a href="">discover <i class="fa fa-arrow-right"></i></a>
+                                <a href="">View <i class="fa fa-arrow-right"></i></a>
                             </div>
-                        </a>
+                        <!-- </a> -->
                     </div>
-                    <div class="card">
-                        <a href="">
+                    <div class="card" id="pp" onclick="openpopup('FULLSTACK')">
+                        <!-- <a href=""> -->
                             <div class="s-logo">
                                 <img src="image/web-logo2.png" alt="">
                             </div>
                             <h3>BACKEND DEVELOPMENT</h3>
                             <p>Web development blends structure and creativity: front-end visuals, back-end logic, accessibility, performance, security, and ongoing optimization.</p>
                             <div class="dis">
-                                <a href="">discover <i class="fa fa-arrow-right"></i></a>
+                                <a href="">View <i class="fa fa-arrow-right"></i></a>
                             </div>
-                        </a>
+                        <!-- </a> -->
                     </div>
                 </div>
             </div>
@@ -110,7 +127,7 @@
                     <p>Have any project for me?</p>
                     <div class="tik">
                         <h4>let's connect via WhatsApp</h4>
-                        <a href="https://wa.me/message/WHREAPC3O3NQG1">connect</a>
+                        <a href="https://wa.me/message/WHREAPC3O3NQG1" target="_blank">connect</a>
                     </div>
                 </div>
                 <div class="rt">
@@ -182,26 +199,49 @@
             </div>
         </div>
     </div>
+
+    <!-- pop up page -->
+    <div class="pop">
+        <div class="sup">
+            <h1 id="popupText">fullstack portfolio</h1>
+            <i class="fa fa-times" id="fas" onclick="closepopup()"></i>
+        </div>
+         <div class="content">
+            <div class="left">
+                <img src="image/team2.jpg" alt="">
+            </div>
+            <div class="right">
+                <h2>a car dealer website. for inventory and showing collection</h2>
+                <p>a car dealer is known by their collection of sound vehicle</p>
+                <div class="fram">
+                    <!-- <span></span><span></span> <span></span><span></span>
+                    <span></span> -->
+                </div>
+                <ul>
+                    <li>car sale</li>
+                    <li>car lease</li>
+                    <li>car repair</li>
+                    <li>condemned vehicles</li>
+                    <li>accidented vehicles</li>
+                </ul>
+                <a href="https://emmako-refresh.vercel.app/" target="_blank">view page</a>
+            </div>
+            
+         </div>
+         <div class="nesting">
+            
+         </div>
+    </div>
     
-    
 
 
 
 
 
 
-    <script>
-        
-        // for toggle navigations
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  
+  <script src="js/script.js"></script>
 
-        menu_bar = document.querySelector('.toggle i');
-        menu_box = document.querySelector('.nav');
-
-        menu_bar.onclick = function () {
-            menu_box.classList.toggle("active");
-        }
-      
-
-    </script>
 </body>
 </html>
